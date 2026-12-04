@@ -13,10 +13,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - name: Install, build, and upload
-        uses: withastro/action@v6
+      - name: Upload personal site
+        uses: actions/upload-pages-artifact@v3
         with:
-          node-version: 24
+          path: personal-site
   deploy:
     needs: build
     runs-on: ubuntu-latest
